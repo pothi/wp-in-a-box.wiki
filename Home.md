@@ -13,9 +13,15 @@
 
 At the end of the installation, the following credentials would be provided...
 
-+ SSH username / password (with sudo privilege).
-+ SFTP username / password (with no access to SSH).
-+ PhpMyAdmin username / password (see below for the PhpMyAdmin URL).
++ SFTP username and password (with no access to SSH).
++ PhpMyAdmin username and password (see below on how to create or setup PhpMyAdmin URL).
++ (optional) SSH username and / or password (with sudo privilege).
+
+Note 1: Root login is disabled by default. The password for root, if any, is still valid (that can be used to login via console, if provided by the host). If you logged-in as root using SSH key, then please use the SSH username supplied at the end of the installation. The SSH user is created with sudo privilege, using the key attached to the root at the time of creation of server.
+
+Note 2: SSH username / password would **_not_** be created on servers where there is already an SSH user with sudo privilege! Example: Amazon EC2!
+
+Note 3: SSH password would **_not_** be created, if the server was created using a SSH key and you logged into the server as root using that key. Example: DigitalOcean! As mentioned on note #1, the SSH user is created with sudo privilege, using the key attached to the root at the time of creation of server.
 
 ## PhpMyAdmin URL
 
@@ -34,4 +40,4 @@ This command would do the following...
 * When DNS is updated throughout the internet, an SSL certificate will be automatically installed using CertBot and PhpMyAdmin would be served on the provided domain.
 * The server will automatically update PhpMyAdmin when there is a new version.
 * You may force installation of PhpMyAdmin by using the option `--force` (when there are multiple IPs attached to the server and the script doesn't find the correct IP address of the server or the supplied domain name).
-* There is no way to force the installation of PhpMyAdmin on port 80.
+* There is no way to force the installation of PhpMyAdmin on port 80. Sorry!
