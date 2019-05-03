@@ -23,7 +23,9 @@ Note 2: SSH username / password would **_not_** be created on servers where ther
 
 Note 3: SSH password would **_not_** be created, if the server was created using a SSH key and you logged into the server as root using that key. Example: DigitalOcean! As mentioned on note #1, the SSH user is created with sudo privilege, using the key attached to the root at the time of creation of server.
 
-## PhpMyAdmin URL
+## PhpMyAdmin URL [ToDo]
+
+**Note: This future is not ready. Please ignore the following text. I thought about it as a proof-of-concept and kept it as a note-to-myself.**
 
 PhpMyAdmin would be installed automatically on a domain name supplied by you, such as `pma_random_string.example.com` or at `example.com/pma_random_string`. Please update the DNS of this domain to point to the server and run the following command to set it up on the server...
 
